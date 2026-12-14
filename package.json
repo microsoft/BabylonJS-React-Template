@@ -26,7 +26,7 @@
     "@babylonjs/core": "^9.35.0",
     "@babylonjs/inspector": "^9.35.0",
     "@babylonjs/materials": "^9.35.0",
-    "@reduxjs/toolkit": "^2.14.0",
+    "@reduxjs/toolkit": "^2.16.0",
     "cesium": "^1.147.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
