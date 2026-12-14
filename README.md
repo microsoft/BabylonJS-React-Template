@@ -20,6 +20,7 @@ The project is built on top of [Vite](https://vite.dev/) with TypeScript, React 
   * [Babylon](https://www.babylonjs.com/) dependencies for rendering 3D content, with a sample scene to get started
   * [Redux Toolkit (RTK)](https://redux-toolkit.js.org/) for state management
 * Build scripts for local deployment
+* GitHub Actions CI and security checks (typecheck, lint, build, npm audit, Dependency Review, and CodeQL)
 * DevOps Build pipelines
 
 # Getting Started
