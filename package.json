@@ -25,7 +25,7 @@
     "@azure/msal-react": "^5.9.0",
     "@babylonjs/core": "^9.38.1",
     "@babylonjs/inspector": "^9.38.1",
-    "@babylonjs/materials": "^9.38.1",
+    "@babylonjs/materials": "^9.39.0",
     "@reduxjs/toolkit": "^2.16.0",
     "cesium": "^1.148.1",
     "react": "^19.3.1",
