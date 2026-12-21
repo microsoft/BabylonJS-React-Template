@@ -23,7 +23,7 @@
   "dependencies": {
     "@azure/msal-browser": "^5.31.0",
     "@azure/msal-react": "^5.9.0",
-    "@babylonjs/core": "^9.38.1",
+    "@babylonjs/core": "^9.39.0",
     "@babylonjs/inspector": "^9.38.1",
     "@babylonjs/materials": "^9.38.1",
     "@reduxjs/toolkit": "^2.16.0",
